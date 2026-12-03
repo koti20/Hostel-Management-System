@@ -8,7 +8,7 @@ import java.util.Map;
 @RestController
 public class RootController {
 
-    @GetMapping("/")
+    @GetMapping("/health")
     public Map<String, String> root() {
         return Map.of(
                 "service", "Hostel Management System",
